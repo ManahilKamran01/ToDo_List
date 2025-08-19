@@ -1,0 +1,41 @@
+<h1>Todo Dashboard</h1>
+<h3>Enter Task</h3>
+<oj-form-layout direction="column"
+                class="oj-form-layout-full-width"
+                max-columns="3">
+  <oj-input-text label-hint="Task Title"
+                 value="{{inputTitle}}"
+                 label-edge="inside"></oj-input-text>
+  <oj-input-text label-hint="Task Description"
+                 value="{{inputDescription}}"
+                 label-edge="inside"></oj-input-text>
+  <oj-button on-oj-action="[[addTask]]"
+             style="background-color:rgb(238, 87, 117); color:white;">Add
+    Task</oj-button>
+</oj-form-layout>
+
+<h3>Tasks</h3>
+<ul data-bind="foreach: taskList"
+    style="list-style:none; padding:0;">
+  <li style="margin-bottom:12px; padding:8px; border:1px solid #ccc; border-radius:5px;"
+      data-bind="css: { 'task-done': status() === 'Completed' }">
+    <strong data-bind="text: taskTitle"></strong> - <span
+          data-bind="text: taskDescription"></span>
+    <br />
+    <strong>Status</strong> <span
+          data-bind="text: status"></span>
+    <br />
+    <oj-button on-oj-action="[[$parent.completeTask.bind($parent, $data)]]"
+               disabled="[[$data.status() === 'Completed']]"
+               style="margin-right:8px; background-color:rgb(56, 236, 56); color:white;">Complete</oj-button>
+    <oj-button on-oj-action="[[$parent.deleteTask.bind($parent, $data)]]"
+               style="background-color:rgb(238, 87, 117); color:white;">Delete</oj-button>
+  </li>
+</ul>
+
+<style>
+  .task-done {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+</style>

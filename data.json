@@ -1,0 +1,74 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskId": 1,
+      "taskTitle": "Buy groceries",
+      "taskDescription": "Milk, Bread, Eggs",
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "taskId": 2,
+      "taskTitle": "Complete Oracle JET project",
+      "taskDescription": "Finish the to-do list feature",
+      "status": "Completed"
+    },
+    {
+      "id": "ec5a",
+      "taskTitle": "hello",
+      "taskDescription": "greetings",
+      "status": "Completed",
+      "taskId": "ec5a"
+    },
+    {
+      "id": "506c",
+      "taskTitle": "instant cooking",
+      "taskDescription": "have to ready full meal",
+      "status": "Pending"
+    },
+    {
+      "id": "c996",
+      "taskTitle": "tea",
+      "taskDescription": "making tea",
+      "status": "Pending",
+      "taskId": "c996"
+    },
+    {
+      "id": "2204",
+      "taskTitle": "completing oracle jet",
+      "taskDescription": "diving into details",
+      "status": "Pending"
+    },
+    {
+      "id": "5dc4",
+      "taskTitle": "jjjj",
+      "taskDescription": "hh",
+      "status": "Completed"
+    },
+    {
+      "id": "5727",
+      "taskTitle": "uuu",
+      "taskDescription": "pppp",
+      "status": "Pending"
+    },
+    {
+      "id": "2209",
+      "taskTitle": "hhhhh",
+      "taskDescription": "eloooooo",
+      "status": "Pending"
+    },
+    {
+      "id": "e8ad",
+      "taskTitle": "all",
+      "taskDescription": "hello",
+      "status": "Completed"
+    },
+    {
+      "id": "95d6",
+      "taskTitle": "giving water to plants",
+      "taskDescription": "going to park",
+      "status": "Completed"
+    }
+  ]
+}

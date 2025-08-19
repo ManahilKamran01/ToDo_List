@@ -1,0 +1,55 @@
+<h1>Todo List</h1>
+
+<oj-form-layout direction="column" class="oj-form-layout-full-width" max-columns="3">
+  <oj-input-text
+    label-hint="Task Title"
+    value="{{inputTitle}}"
+    label-edge="inside">
+  </oj-input-text>
+
+  <oj-input-text
+    label-hint="Task Description"
+    value="{{inputDescription}}"
+    label-edge="inside">
+  </oj-input-text>
+
+  <oj-button chroming="danger" on-oj-action="[[addTask]]">
+    Add Task
+  </oj-button>
+</oj-form-layout>
+
+<oj-table id="taskTable"
+  data="[[dataProvider]]"
+  display="grid"
+  style="margin-top:16px; max-width:1000px;"
+  columns='[
+    {"headerText": "ID", "field": "taskId"},
+    {"headerText": "Title", "field": "taskTitle"},
+    {"headerText": "Description", "field":"taskDescription"},
+    {"headerText": "Status", "field":"status"},
+    {"headerText":"Complete","template":"completeTemplate"},
+    {"headerText":"Delete","template":"deleteTemplate"}
+  ]'>
+
+  <!-- Complete Button Template -->
+  <template slot="completeTemplate" data-oj-as="cell">
+    <oj-button id="complete-btn-[[cell.row.id]]" chroming="solid">
+      Complete
+    </oj-button>
+  </template>
+
+  <!-- Delete Button Template -->
+  <template slot="deleteTemplate" data-oj-as="cell">
+    <oj-button on-oj-action="[[function(){deleteTask(cell.row.text)}]]" id="delete-btn-[[cell.row.id]]" chroming="solid" style="background-color:crimson; color:white;">
+      Delete
+    </oj-button>
+  </template>
+
+</oj-table>
+
+<style>
+  .task-done {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+</style>
